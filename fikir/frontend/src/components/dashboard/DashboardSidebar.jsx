@@ -1,4 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom';
+import BrandMark from '../BrandMark.jsx';
 
 const navItems = [
   { to: '/dashboard', label: 'Dashboard', end: true, alsoActivePrefixes: [] },
@@ -12,19 +13,8 @@ const navItems = [
   { to: '/resources', label: 'Materials', end: true, alsoActivePrefixes: [] },
 ];
 
-function NavItem({ to, label, end, disabled, onNavigate, alsoActivePrefixes = [] }) {
+function NavItem({ to, label, end, onNavigate, alsoActivePrefixes = [] }) {
   const location = useLocation();
-  if (disabled) {
-    return (
-      <span
-        className="flex cursor-not-allowed items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-neutral-400"
-        title="Coming in a future update"
-      >
-        <span className="h-1.5 w-1.5 rounded-full bg-neutral-300" aria-hidden />
-        {label}
-      </span>
-    );
-  }
   const prefixActive = alsoActivePrefixes.some((p) => location.pathname.startsWith(p));
   return (
     <NavLink
@@ -68,11 +58,7 @@ export default function DashboardSidebar({ open, onClose }) {
       >
         <div className="flex h-16 items-center justify-between border-b border-neutral-100 px-4">
           <div className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-emerald/15 text-brand-emerald">
-              <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-                <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
-              </svg>
-            </div>
+            <BrandMark />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-brand-emerald">Fikir</p>
               <p className="text-sm font-bold text-deep-blue">EUEE Prep</p>

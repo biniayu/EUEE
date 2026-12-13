@@ -1,25 +1,12 @@
 import { Link } from 'react-router-dom';
-
-function LogoMark() {
-  return (
-    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-deep-blue text-white">
-      <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path
-          d="M13 4L7 14h4.5l-1 6 7-10h-4l1-6z"
-          fill="currentColor"
-          className="text-brand-emerald"
-        />
-      </svg>
-    </div>
-  );
-}
+import BrandMark from './BrandMark.jsx';
 
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-white pb-16 pt-6 md:pb-24">
       <header className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2">
-          <LogoMark />
+          <BrandMark />
           <span className="text-lg font-bold tracking-tight text-neutral-900">EUEE Prep</span>
         </Link>
 

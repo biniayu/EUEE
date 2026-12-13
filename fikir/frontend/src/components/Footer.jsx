@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import BrandMark from './BrandMark.jsx';
 
 export default function Footer() {
   return (
@@ -6,11 +7,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-14 sm:px-6 lg:flex-row lg:items-start lg:justify-between lg:px-8">
         <div>
           <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-deep-blue text-white">
-              <svg className="h-5 w-5 text-brand-emerald" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M13 4L7 14h4.5l-1 6 7-10h-4l1-6z" />
-              </svg>
-            </div>
+            <BrandMark />
             <span className="text-lg font-bold text-neutral-900">EUEE Prep</span>
           </Link>
           <p className="mt-3 max-w-xs text-sm text-neutral-500">
