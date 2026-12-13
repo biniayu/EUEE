@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: euee-backend
+    runtime: node
+    rootDir: fikir/backend
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true

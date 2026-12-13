@@ -100,6 +100,17 @@ NODE_ENV=production npm start
 
 Set `DATABASE_URL` and a strong `JWT_SECRET` in the production environment. Configure CORS, hosting, and any external service credentials according to your deployment environment.
 
+## Deploying to Render and Vercel
+
+The repository includes a Render Blueprint at `render.yaml` and Vercel configuration at `fikir/frontend/vercel.json`.
+
+1. In Render, create a new Blueprint from this repository. The Blueprint creates the `euee-backend` web service. Set its `DATABASE_URL` to a reachable PostgreSQL database URL; Render Postgres or another hosted PostgreSQL provider can be used. `JWT_SECRET` is generated automatically.
+2. In Vercel, import this repository and set the project **Root Directory** to `fikir/frontend`. Vercel detects Vite; use `npm run build` and `dist` if prompted.
+3. The Vercel rewrite proxies `/api/*` requests to `https://euee-backend.onrender.com`, keeping API and authentication-cookie requests on the frontend's origin. If Render assigns a different service URL, update the destination in `fikir/frontend/vercel.json` and redeploy Vercel.
+4. Add optional `GROQ_API_KEY`, `GROQ_MODEL`, and `CLOUDINARY_*` variables to the Render service if you use the AI tutor or resource uploads.
+
+The backend runs database migrations at startup. Make sure the database URL is valid before deploying; the service will fail to start if it cannot connect or apply migrations.
+
 ## Testing
 
 See [`fikir/TESTING.md`](fikir/TESTING.md) for the manual end-to-end testing checklist. The checklist covers signup and onboarding, lessons, practice, AI tutoring, study plans, uploads, and notifications. The package manifests currently provide development and build scripts; automated tests are not yet configured.
