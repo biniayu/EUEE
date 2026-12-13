@@ -225,7 +225,7 @@ async function callGroqPlanner({ userPayload, hoursPerWeek, examDate, preference
     throw err;
   }
 
-  const model = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
+  const model = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
 
   const userContent = JSON.stringify({
     instruction: 'Build one weekly study plan from the data below.',
