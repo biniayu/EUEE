@@ -109,7 +109,7 @@ export default function NotificationBell({ pollMs = 45000, initialUnread = null 
         type="button"
         id="notifications-menu-button"
         onClick={() => setOpen((o) => !o)}
-        className="relative rounded-full border border-neutral-200 p-2 text-neutral-600 transition hover:bg-neutral-50 hover:text-deep-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-emerald focus-visible:ring-offset-2"
+        className="relative rounded-full border border-neutral-200 p-3 text-neutral-600 transition hover:bg-neutral-50 hover:text-deep-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-emerald focus-visible:ring-offset-2"
         aria-expanded={open}
         aria-haspopup="true"
         aria-controls="notifications-menu-panel"
@@ -135,7 +135,7 @@ export default function NotificationBell({ pollMs = 45000, initialUnread = null 
           id="notifications-menu-panel"
           role="menu"
           aria-labelledby="notifications-menu-button"
-          className="absolute right-0 z-50 mt-2 w-[min(100vw-2rem,22rem)] max-h-[min(70vh,24rem)] overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl ring-1 ring-black/5 transition-opacity duration-200"
+          className="absolute right-0 z-50 mt-2 w-[min(calc(100vw_-_2rem),_22rem)] max-h-[min(70vh,24rem)] overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl ring-1 ring-black/5 transition-opacity duration-200"
         >
           <div className="flex items-center justify-between border-b border-neutral-100 bg-deep-blue px-3 py-2.5 text-white">
             <p className="text-sm font-bold">Notifications</p>

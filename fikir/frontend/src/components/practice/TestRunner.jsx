@@ -106,7 +106,7 @@ export default function TestRunner({
         )}
       </div>
 
-      <div className="border-t border-neutral-200 bg-white p-4">
+      <div className="border-t border-neutral-200 bg-white p-4 pb-[calc(1rem_+_env(safe-area-inset-bottom))]">
         <div className="mx-auto flex max-w-2xl flex-wrap gap-2 sm:justify-between">
           <button
             type="button"

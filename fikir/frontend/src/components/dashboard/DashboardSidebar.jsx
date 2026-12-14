@@ -66,7 +66,7 @@ export default function DashboardSidebar({ open, onClose }) {
           </div>
           <button
             type="button"
-            className="rounded-lg p-2 text-neutral-500 hover:bg-neutral-100 lg:hidden"
+            className="rounded-lg p-3 text-neutral-500 hover:bg-neutral-100 lg:hidden"
             onClick={close}
             aria-label="Close menu"
           >

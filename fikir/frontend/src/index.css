@@ -15,6 +15,13 @@ html {
 
 body {
   font-family: var(--font-sans);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
 }
 
 /* Phase 14: Focus visibility (keyboard + WCAG), light-mode first; dark via prefers-color-scheme when added later */

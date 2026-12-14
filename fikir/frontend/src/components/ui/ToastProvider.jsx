@@ -43,7 +43,7 @@ function ToastItem({ id, message, type, onDismiss }) {
 const ToastList = memo(function ToastList({ toasts, onDismiss }) {
   return (
     <div
-      className="pointer-events-none fixed bottom-4 right-4 z-[200] flex flex-col gap-2 sm:bottom-6 sm:right-6"
+      className="pointer-events-none fixed bottom-[calc(1rem_+_env(safe-area-inset-bottom))] right-4 z-[200] flex w-[calc(100vw_-_2rem)] flex-col gap-2 sm:bottom-6 sm:right-6 sm:w-auto"
       aria-label="Notifications"
     >
       {toasts.map((t) => (

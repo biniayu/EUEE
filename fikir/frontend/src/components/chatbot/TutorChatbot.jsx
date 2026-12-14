@@ -131,7 +131,7 @@ export default function TutorChatbot() {
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="fixed bottom-5 right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-brand-emerald text-white shadow-lg shadow-brand-emerald/35 ring-2 ring-white transition hover:scale-105 hover:bg-emerald-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-emerald/40 sm:bottom-6 sm:right-6"
+        className="fixed bottom-[calc(1.25rem_+_env(safe-area-inset-bottom))] right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-brand-emerald text-white shadow-lg shadow-brand-emerald/35 ring-2 ring-white transition hover:scale-105 hover:bg-emerald-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-emerald/40 sm:bottom-6 sm:right-6"
         aria-expanded={open}
         aria-label={open ? 'Close tutor chat' : 'Open AI tutor'}
       >
@@ -147,7 +147,7 @@ export default function TutorChatbot() {
       </button>
 
       <div
-        className={`fixed inset-x-0 bottom-0 z-[99] flex max-h-[85dvh] flex-col rounded-t-3xl border border-neutral-200/90 bg-white shadow-2xl transition-transform duration-300 ease-out sm:inset-auto sm:bottom-24 sm:right-6 sm:max-h-[min(32rem,70vh)] sm:w-[min(100vw-2rem,22rem)] sm:rounded-3xl ${
+        className={`fixed inset-x-0 bottom-0 z-[99] flex max-h-[85dvh] flex-col rounded-t-3xl border border-neutral-200/90 bg-white pb-[env(safe-area-inset-bottom)] shadow-2xl transition-transform duration-300 ease-out sm:inset-auto sm:bottom-24 sm:right-6 sm:max-h-[min(32rem,70vh)] sm:w-[min(calc(100vw_-_2rem),_22rem)] sm:rounded-3xl sm:pb-0 ${
           open ? 'translate-y-0' : 'pointer-events-none translate-y-[110%] sm:translate-y-8 sm:opacity-0'
         }`}
         aria-hidden={!open}

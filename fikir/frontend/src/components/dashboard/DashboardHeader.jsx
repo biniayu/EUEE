@@ -32,7 +32,7 @@ export default function DashboardHeader({
         <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
-            className="rounded-xl border border-neutral-200 p-2 text-deep-blue shadow-sm transition hover:bg-neutral-50 lg:hidden"
+            className="rounded-xl border border-neutral-200 p-3 text-deep-blue shadow-sm transition hover:bg-neutral-50 lg:hidden"
             onClick={onMenuClick}
             aria-label="Open menu"
           >
